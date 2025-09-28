@@ -1,0 +1,129 @@
+body {
+    /*background-color: lightgray;*/
+    background: linear-gradient(0.25turn, #394580, #19bfe0, #394580);
+}
+
+/*Imagen principal*/
+img[src="./src/images/img1.png"] {
+    position: relative;
+    width: 100%;
+}
+
+/* Textos p, h*/
+.description {
+    width: 65%;
+    text-align: center;
+    padding-bottom: 2%;
+    color: gray;
+    font-size: 1.2em;
+
+}
+
+.titleSummary {
+    padding-top: 1em;
+}
+
+/*Main div*/
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30em;
+    background-color: white;
+    border-radius: 1em;
+    overflow:hidden;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 5%;
+}
+
+
+/*Order details box*/
+
+.orderDetails {
+    display: flex;
+    background-color: #F7F9FF;
+    padding: 1em;
+    border-radius: 25px;
+    width: 73%;
+    justify-content: space-between;
+}
+
+img[src="./src/images/music_simbol.png"] {
+    width: 3.3em;
+    height: 3.3em;
+    border-radius: 100px;
+    padding-right: 1em;
+    
+}
+
+.currentPlan {
+    position: relative;
+    left: -12%;
+    margin-top: 3%;
+    padding-right: 1em;
+    
+}
+.currentPlan > p {
+    margin-top: 0px;
+    margin-bottom: 7px;
+    font-family: sans-serif;
+}
+.planType {
+    font-weight: bold;
+}
+.planPrice {
+    color: grey;
+}
+#btnPlan {
+    background-color: #F7F9FF;
+    border: none;
+    font-family: sans-serif;
+    cursor: pointer;
+    color: #382AE1;
+    font-weight: bold;
+    font-size: 1em;
+    margin: 0px;
+    padding:0px 5px 0px 5px;
+}
+#btnPlan:hover {
+    /*font-size: 1.005em;*/
+    color: #2318AB;
+}
+
+/* btn Proceed to Payment y Cancel Order*/
+
+#btnPayment {
+    width: 79%;
+    background-color: #382AE1;
+    border: none;
+    color: white;
+    font-family: sans-serif;
+    padding: 1em;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 0px 10px 20px rgb(182, 181, 181);    
+    cursor: pointer;
+}
+#btnPayment:hover {
+    box-shadow: 0px 10px 20px rgb(156, 155, 155);
+}
+
+#btnCancel {
+    width: 30%;
+    background-color: white;
+    border: none;
+    color: grey;
+    font-family: arial;
+    padding: 0.5em;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    font-size: 1.0em;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#btnCancel:hover {
+    text-decoration: underline;}
